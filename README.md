@@ -24,14 +24,14 @@ Technologies explored through projects, labs, and independent learning.
 
 | Area | Technologies |
 | :--- | :--- |
-| Languages | `Python` `JavaScript` `SQL` `Bash` |
+| Languages | `Python` `C#` `C` `Java` `SQL` `Bash` |
 | Frontend | `HTML` `CSS` `JavaScript` |
 | Backend | `Django` `Django REST Framework` `Flask` |
-| Databases | `PostgreSQL` `SQLite` |
+| Databases | `PostgreSQL` `SQLite` `MySQL`|
 | Security testing | `Burp Suite` `Nmap` `Metasploit` `ffuf` `Gobuster` `SQLmap` |
 | Network analysis | `Wireshark` `TCP/IP` `DNS` `HTTP/S` |
-| Application security | `JWT` `RBAC` `RLS` `Argon2` `API keys` |
-| Systems & infrastructure | `Linux` `Fedora` `Kali Linux` `Docker` `Podman` `Git` |
+| Application security | `Web & API` `OWASP TOP 10` `Authenticaion & Authorization Testing` |
+| Systems & infrastructure | `Linux` `Kali Linux` `Docker` `Podman` `Git` |
 
 ## Selected projects
 
