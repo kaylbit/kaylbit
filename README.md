@@ -44,14 +44,6 @@ Technologies explored through projects, labs, and independent learning.
 
 [Browse all repositories](https://github.com/kaylbit?tab=repositories)
 
-## Contribution activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaylbit/kaylbit/profile-animations/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kaylbit/kaylbit/profile-animations/snake.svg" />
-  <img alt="Animated snake traversing kaylbit's GitHub contribution calendar" src="https://raw.githubusercontent.com/kaylbit/kaylbit/profile-animations/snake.svg" width="100%" />
-</picture>
-
 <sub>Contribution animation generated with <a href="https://github.com/Platane/snk">Platane/snk</a>.</sub>
 
 ---
