@@ -44,8 +44,6 @@ Technologies explored through projects, labs, and independent learning.
 
 [Browse all repositories](https://github.com/kaylbit?tab=repositories)
 
-<sub>Contribution animation generated with <a href="https://github.com/Platane/snk">Platane/snk</a>.</sub>
-
 ---
 
 <sub>Security testing is conducted in authorized or controlled environments.</sub>
