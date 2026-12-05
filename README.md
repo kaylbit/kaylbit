@@ -1,6 +1,6 @@
 <!-- kaylbit / profile -->
 <p align="center">
-  <img src="./assets/banner.gif" width="100%" alt="Kyle Anjelo Romano (kaylbit) — Cybersecurity | Web Development. Animated terminal, decorative binary stream and simulated network." />
+  <img src="./assets/banner-v5.gif" width="100%" alt="Kyle Anjelo Romano (kaylbit) — Cybersecurity | Web Development. Animated terminal, decorative binary stream and simulated network." />
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/kyle-anjelo-romano-3299ba381/"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>
